@@ -65,5 +65,4 @@ Ta utgangspunkt i `blog/best-plant-milk-for-baking.html` (front matter → head 
 
 ## Kjente mangler (ikke fikset ennå)
 
-- `privacy.html` mangler kontakt-e-post (TODO i filen)
 - Titlene inneholder «(2026)» og må oppdateres ved årsskiftet
