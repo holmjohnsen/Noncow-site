@@ -30,7 +30,9 @@
       "image": "https://noncow.com/images/overnight-oats-mason-jar.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {"@type": "Organization", "name": "NonCow", "logo": {"@type": "ImageObject", "url": "https://noncow.com/logo.png"}},
@@ -52,7 +54,9 @@
       "image": ["https://noncow.com/images/overnight-oats-mason-jar.jpg"],
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "prepTime": "PT10M",
@@ -108,15 +112,15 @@
     <div class="container">
         {% include header.html %}
 
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Overnight Oats with Plant Milk</span>
-        </div>
+        </nav>
 
         <article>
             <h1>Overnight Oats with Plant Milk: No-Cook Make-Ahead Breakfast</h1>
             
             <div class="blog-meta">
-                📅 Published: March 27, 2026 | ⏱️ 5 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: March 27, 2026 | ⏱️ 5 min read
             </div>
 
             <img width="1200" height="800" src="/images/overnight-oats-mason-jar.jpg" alt="Overnight oats prepared in mason jar with plant milk" style="width: 100%; height: auto; border-radius: 10px; margin: 20px 0;">

@@ -30,7 +30,9 @@
       "image": "https://noncow.com/images/barista-pouring-plant-milk-latte-art.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {
@@ -136,15 +138,15 @@
         {% include header.html %}
 
         <!-- Breadcrumbs -->
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Best Plant Milk for Coffee: Barista's Guide</span>
-        </div>
+        </nav>
 
         <article>
             <h1>Best Plant Milk for Coffee: Barista's Guide (2026)</h1>
             
             <div class="blog-meta">
-                📅 Published: October 15, 2025 | Updated: January 1, 2026 | ⏱️ 6 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: October 19, 2025 | Updated: January 1, 2026 | ⏱️ 6 min read
             </div>
             
             <img width="1200" height="800" src="/images/barista-pouring-plant-milk-latte-art.jpg" 
@@ -182,7 +184,7 @@
             
             <img width="1200" height="800" src="/images/plant-milk-latte-art-coffee.jpg" 
                  alt="Latte with latte art in black cup on dark background" 
-                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;">
+                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;" loading="lazy">
             
             <p><strong>Why it wins:</strong> Oat milk has become the default plant milk at specialty coffee shops for good reason. It steams beautifully, creates microfoam for latte art, and has a naturally sweet, creamy taste that enhances coffee without overpowering it.</p>
             
@@ -292,7 +294,7 @@
             
             <img width="1200" height="815" src="/images/espresso-machine-brewing-coffee.jpg" 
                  alt="Espresso machine brewing fresh espresso shot into white cup" 
-                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;">
+                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;" loading="lazy">
             
             <h3>Using a Steam Wand (Espresso Machine)</h3>
             <ol>

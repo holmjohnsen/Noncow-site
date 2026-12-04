@@ -30,7 +30,9 @@
       "image": "https://noncow.com/images/plant-based-hot-chocolate-cozy-mug.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {
@@ -118,15 +120,15 @@
     <div class="container">
         {% include header.html %}
 
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Plant-Based Hot Chocolate Bar</span>
-        </div>
+        </nav>
 
         <article>
             <h1>Plant-Based Hot Chocolate Bar: Complete Holiday Party Guide</h1>
             
             <div class="blog-meta">
-                📅 Published: March 23, 2026 | ⏱️ 7 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: March 23, 2026 | ⏱️ 7 min read
             </div>
 
             <img width="1200" height="669" src="/images/plant-based-hot-chocolate-cozy-mug.jpg" alt="Warm and cozy plant-based hot chocolate with steam, marshmallows and cinnamon stick" style="width: 100%; height: auto; border-radius: 10px; margin: 20px 0;">

@@ -2,7 +2,7 @@
 
 > NonCow (noncow.com) helps people choose the right plant-based milk. It has an interactive quiz that recommends a dairy alternative based on use, taste, values, allergies and texture, and in-depth guides comparing oat, soy, almond, coconut, pea and other plant milks for specific uses such as coffee, tea, baking, cooking, smoothies, kids and diets.
 
-Content is written by Øyvind Holm-Johnsen (https://www.linkedin.com/in/holmjohnsen/). The site earns commissions through the Amazon Associates program; recommendations are based on nutrition, use case and taste, and the quiz is not influenced by commissions. Articles are updated regularly and dated.
+Content is written by Øyvind Holm-Johnsen (about page: https://noncow.com/about, LinkedIn: https://www.linkedin.com/in/holmjohnsen/). The site earns commissions through the Amazon Associates program; recommendations are based on nutrition, use case and taste, and the quiz is not influenced by commissions. Every guide shows when it was published and last updated.
 
 Key recommendations from the guides:
 
@@ -12,8 +12,8 @@ Key recommendations from the guides:
 - Chai: barista oat milk balances the spices best; full-fat coconut milk adds richness.
 - Cereal: oat milk for flavor, almond milk keeps flakes crisp longest, soy milk adds the most protein.
 - Overnight oats: oat milk gives the creamiest texture; base recipe is 1/2 cup oats to 1 cup plant milk.
-- Smoothies and protein shakes: soy milk (7-9 g protein per cup) is the best all-round base; oat milk is creamiest.
-- Highest protein: soy milk (8-9 g per cup), pea milk (8 g) and oat protein milks (8 g).
+- Smoothies and protein shakes: soy and pea milk (7-9 g protein per cup) are the best all-round bases; oat milk is creamiest.
+- Highest protein: soy milk (7-9 g per cup), pea milk (8 g) and oat protein milks (8 g).
 - Soy vs oat: soy wins on protein and complete amino acids; oat wins on taste, creaminess and coffee performance.
 - Oat vs almond: oat wins for coffee, creaminess and sustainability; almond for low calories, smoothies and budget.
 
@@ -22,6 +22,7 @@ Key recommendations from the guides:
 - [Plant milk quiz](https://noncow.com/quiz): Six-question quiz that matches you with the best plant milk for your needs
 - [Home](https://noncow.com/): Overview, quiz and latest guides
 - [Blog index](https://noncow.com/blog/): All guides, reviews and comparisons
+- [About](https://noncow.com/about): Who writes NonCow, how the guides are researched and how the site makes money
 
 ## Guides by use
 

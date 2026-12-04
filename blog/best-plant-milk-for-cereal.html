@@ -33,7 +33,9 @@
       "image": "https://noncow.com/images/plant-milk-cereal-bowl-topview.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {
@@ -142,20 +144,19 @@
         {% include header.html %}
 
         <!-- Breadcrumbs -->
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Best Plant Milk for Cereal</span>
-        </div>
+        </nav>
             
         <article>
             <h1>Best Plant Milk for Cereal: Crunch-Tested (2026)</h1>
 
             <div class="blog-meta">
-                📅 Published: November 7, 2025 | Updated: January 10, 2026 | ⏱️ 6 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: November 7, 2025 | Updated: January 10, 2026 | ⏱️ 6 min read
             </div>
 
             <img width="1000" height="1500" src="/images/plant-milk-cereal-bowl-topview.jpg" 
-                 alt="Bowl of puffed cereal with spoon in morning light" 
-                 loading="lazy"
+                 alt="Bowl of puffed cereal with spoon in morning light"
                  style="width:100%; height:auto; border-radius:15px; margin:20px 0 30px 0; box-shadow:0 4px 20px rgba(0,0,0,0.15);">
 
             <div class="affiliate-disclosure">
@@ -172,8 +173,7 @@
             <h2>🥇 Oat Milk – The Breakfast MVP</h2>
             <img width="1200" height="800" src="/images/bowl-of-cereal-with-plant-milk.jpg"
                  alt="Cereal with oat milk in a white bowl and golden spoon"
-                 loading="lazy"
-                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);">
+                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);" loading="lazy">
 
             <p><strong>Best for:</strong> All cereals – from crunchy granola to cornflakes.</p>
             <ul>
@@ -196,8 +196,7 @@
             <h2>🥈 Almond Milk – The Crunch Preserver</h2>
             <img width="1200" height="1800" src="/images/breakfast-table-with-cereal-and-milk.jpg"
                  alt="Breakfast table with bowl of bran flakes, milk jug and fruit"
-                 loading="lazy"
-                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);">
+                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);" loading="lazy">
 
             <p><strong>Best for:</strong> Light cereals like flakes, muesli, and puffs.</p>
             <ul>
@@ -239,8 +238,7 @@
             <h2>🌱 Pea Milk – The Creamy Newcomer</h2>
             <img width="1200" height="1800" src="/images/hand-holding-bowl-of-cereal-with-milk.jpg"
                  alt="Hand holding bowl of cereal with plant-based milk"
-                 loading="lazy"
-                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);">
+                 style="width:100%; height:auto; border-radius:12px; margin:20px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);" loading="lazy">
             <p><strong>Best for:</strong> Cereal fans who want creamy texture with more protein and less sugar.</p>
             <ul>
                 <li>Rich texture, similar to whole milk</li>
@@ -335,8 +333,7 @@
 
             <img width="1200" height="858" src="/images/plant-milk-bowl-with-cereal.jpg"
                  alt="Bowl of cereal with plant milk close up on white table"
-                 loading="lazy"
-                 style="width:100%; height:auto; border-radius:12px; margin:30px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);">
+                 style="width:100%; height:auto; border-radius:12px; margin:30px 0; box-shadow:0 3px 15px rgba(0,0,0,0.12);" loading="lazy">
 
             <p>Want more plant milk guidance? Check out our guides for <a href="/blog/best-plant-milk-for-smoothies.html">smoothies</a> and <a href="/blog/best-plant-milk-for-coffee.html">coffee</a> to complete your breakfast routine.</p>
 
@@ -374,6 +371,11 @@
                 <a href="/blog/oat-milk-vs-almond-milk.html" class="related-article-card">
                     <h3>🌾 Oat vs Almond Milk</h3>
                     <p>Which wins for flavor, nutrition, and texture?</p>
+                </a>
+
+                <a href="/blog/best-plant-milk-for-keto.html" class="related-article-card">
+                    <h3>🥑 Best Plant Milk for Keto</h3>
+                    <p>Low-carb picks if you eat cereal on keto</p>
                 </a>
             </div>
         </div>

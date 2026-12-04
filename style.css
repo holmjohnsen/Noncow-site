@@ -14,14 +14,14 @@ body {
 }
 
 /* Navigation */
-nav {
+.site-nav {
     text-align: center;
     padding: 20px 0;
     border-bottom: 2px solid #e0e0e0;
     margin-bottom: 30px;
 }
 
-nav a {
+.site-nav a {
     margin: 0 20px;
     color: #667eea;
     text-decoration: none;
@@ -29,7 +29,7 @@ nav a {
     transition: color 0.3s;
 }
 
-nav a:hover {
+.site-nav a:hover {
     color: #764ba2;
 }
 
@@ -63,6 +63,24 @@ nav a:hover {
     font-weight: bold;
     color: #667eea;
     margin-bottom: 10px;
+}
+
+.logo a.logo-title {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Breadcrumbs and article byline */
+.breadcrumbs {
+    font-size: 0.9em;
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.breadcrumbs a,
+.blog-meta a {
+    color: #667eea;
+    text-decoration: none;
 }
 
 .logo p {
@@ -637,7 +655,7 @@ footer a {
         width: 100%;
     }
     
-    nav a {
+    .site-nav a {
         margin: 0 10px;
         font-size: 0.9em;
     }

@@ -23,7 +23,9 @@
       "image": "https://noncow.com/images/berry-smoothie-bowl-hero-1200x630.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {"@type": "Organization", "name": "NonCow", "logo": {"@type": "ImageObject", "url": "https://noncow.com/logo.png"}},
@@ -45,7 +47,9 @@
       "image": ["https://noncow.com/images/berry-smoothie-bowl-hero-1200x630.jpg"],
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "prepTime": "PT10M",
@@ -110,15 +114,15 @@
     <div class="container">
         {% include header.html %}
 
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Berry Smoothie Bowl Recipe</span>
-        </div>
+        </nav>
 
         <article>
             <h1>Berry Plant-Based Smoothie Bowl: Colorful Breakfast That Tastes Like Dessert</h1>
             
             <div class="blog-meta">
-                📅 Published: March 24, 2026 | ⏱️ 5 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: March 24, 2026 | ⏱️ 5 min read
             </div>
 
             <img width="1200" height="630" src="/images/berry-smoothie-bowl-hero-1200x630.jpg" alt="Berry plant-based smoothie bowl with fresh berries, granola, chia seeds and plant milk" style="width: 100%; height: auto; border-radius: 10px; margin: 20px 0;">

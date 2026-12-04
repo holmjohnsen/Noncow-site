@@ -32,7 +32,9 @@
       "image": "https://noncow.com/images/colorful-plant-milk-smoothies-for-kids.jpg",
       "author": {
         "@type": "Person",
+        "@id": "https://noncow.com/about#person",
         "name": "Øyvind Holm-Johnsen",
+        "url": "https://noncow.com/about",
         "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
       },
       "publisher": {
@@ -147,15 +149,15 @@
         {% include header.html %}
 
         <!-- Breadcrumbs -->
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Soy Milk vs Oat Milk: Complete Comparison</span>
-        </div>
+        </nav>
         
         <article>
             <h1>Soy Milk vs Oat Milk: Complete Comparison (2026)</h1>
             
             <div class="blog-meta">
-                📅 Published: January 20, 2026 | ⏱️ 8 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: January 20, 2026 | ⏱️ 8 min read
             </div>
 
             <img width="1200" height="675" src="/images/colorful-plant-milk-smoothies-for-kids.jpg" alt="Colorful plant milk smoothies showing variety and nutritional options for soy milk vs oat milk comparison" style="width: 100%; height: auto; border-radius: 8px; margin: 20px 0;">
@@ -273,7 +275,7 @@
             <h3>🥇 Nutritional Winner: Soy Milk</h3>
             <p>Soy milk clearly wins the nutrition battle. With twice the protein and fewer calories, it's the superior choice for anyone focused on fitness, <a href="/blog/best-plant-milk-for-weight-loss.html">weight management</a>, or meeting daily protein needs. The complete protein profile makes soy milk the only plant milk that truly matches dairy milk nutritionally.</p>
 
-            <img width="1200" height="1812" src="/images/berry-plant-milk-smoothie-kids-nutrition.jpg" alt="Berry smoothie made with plant milk showing nutritional benefits of soy milk vs oat milk" style="width: 100%; height: auto; border-radius: 8px; margin: 20px 0;">
+            <img width="1200" height="1812" src="/images/berry-plant-milk-smoothie-kids-nutrition.jpg" alt="Berry smoothie made with plant milk showing nutritional benefits of soy milk vs oat milk" style="width: 100%; height: auto; border-radius: 8px; margin: 20px 0;" loading="lazy">
             
             <h2>Taste and Texture Comparison</h2>
             
@@ -501,6 +503,11 @@
                 <a href="/blog/soy-milk-benefits-healthy.html" class="related-article-card">
                     <h3>🫘 Is Soy Milk Healthy?</h3>
                     <p>Evidence-based answers about soy milk nutrition, hormones, and health effects</p>
+                </a>
+
+                <a href="/blog/best-plant-milk-for-environment.html" class="related-article-card">
+                    <h3>🌍 Best Plant Milk for the Environment</h3>
+                    <p>How soy, oat, almond and coconut compare on footprint</p>
                 </a>
             </div>
         </div>

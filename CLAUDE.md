@@ -5,7 +5,7 @@ Hostes på GitHub Pages fra `main` (domenet ligger i `CNAME`). GitHub Pages bygg
 
 ## Struktur
 
-- `index.html`: forside · `quiz.html`: quizen (resultatene bygges i JS) · `disclosure.html` · `privacy.html`
+- `index.html`: forside · `quiz.html`: quizen (resultatene bygges i JS) · `about.html` (forfatter, E-E-A-T) · `disclosure.html` · `privacy.html`
 - `blog/index.html`: bloggoversikt (kort sortert med nyeste først) · `blog/*.html`: artikler
 - `style.css`: felles stilark · `sitemap.xml` · `robots.txt`
 - `images/`: bilder. `*-vertical.jpg` (1000×1500) er Pinterest-bilder, de andre er artikkelbilder
@@ -13,8 +13,8 @@ Hostes på GitHub Pages fra `main` (domenet ligger i `CNAME`). GitHub Pages bygg
 
 **Felles elementer ligger i `_includes/` og skal ALDRI kopieres inn i sidene:**
 - `cookie-banner.html`: rett etter `<body>`
-- `header.html`: logo og meny, først inne i `.container`
-- `footer.html`: sist inne i `.container` (årstallet settes automatisk)
+- `header.html`: logo (lenke til `/`) og meny (`nav.site-nav`), først inne i `.container`
+- `footer.html`: lenker til quiz, blogg, about, disclosure og privacy, sist inne i `.container` (årstallet settes automatisk)
 - `consent.html`: samtykke- og GA-skriptet, rett før `</body>`
 
 Alle sider starter med en tom front matter (`---` / `---`), ellers kjører ikke Jekyll includes. Pass på at sidene ikke inneholder `{{` eller `{%` utenfor includes (Liquid-syntaks).
@@ -24,7 +24,7 @@ Alle sider starter med en tom front matter (`---` / `---`), ellers kjører ikke 
 ## Konvensjoner
 
 **Lenker** (bruk alltid samme form, den samme som står i canonical):
-- `/` · `/quiz` · `/blog/` (med skråstrek) · `/blog/<slug>.html` · `/disclosure` · `/privacy`
+- `/` · `/quiz` · `/blog/` (med skråstrek) · `/blog/<slug>.html` · `/about` · `/disclosure` · `/privacy`
 - Alltid rotrelativt (`/style.css`, `/images/...`). Aldri `../`, og ikke `https://noncow.com/...` i interne `href`.
 
 **Canonical:** `https://noncow.com` + samme sti som over, f.eks. `https://noncow.com/blog/<slug>.html`. Skal finnes på alle sider.
@@ -35,9 +35,11 @@ Alle sider starter med en tom front matter (`---` / `---`), ellers kjører ikke 
 
 **Head:** canonical, favicon-lenkene, Open Graph (`og:type/url/title/description/image/site_name`) og Twitter Card (`summary_large_image`). `og:url` = canonical.
 
-**Schema (JSON-LD):** Artikler har `Article` (med `image`, `datePublished`, `dateModified`, `mainEntityOfPage`, `author` = Person «Øyvind Holm-Johnsen» med `sameAs` LinkedIn, `publisher.logo` = `https://noncow.com/logo.png`) og `BreadcrumbList`, og ev. `FAQPage` eller `Recipe`. Alle URL-er i schema og `og:image` må peke på filer som finnes.
+**Schema (JSON-LD):** Artikler har `Article` (med `image`, `datePublished`, `dateModified`, `mainEntityOfPage`, `author` = Person «Øyvind Holm-Johnsen» med `@id` `https://noncow.com/about#person`, `url` `https://noncow.com/about` og `sameAs` LinkedIn, `publisher.logo` = `https://noncow.com/logo.png`) og `BreadcrumbList`, og ev. `FAQPage` eller `Recipe`. Alle URL-er i schema og `og:image` må peke på filer som finnes.
 
-**Overskrifter:** én `<h1>` per side. Logoen i headeren er `<div class="logo-title">`, ikke en overskrift.
+**Overskrifter:** én `<h1>` per side, og ingen hopp i nivå (h1 → h2 → h3). Logoen i headeren er `<a class="logo-title">`, ikke en overskrift.
+
+**Byline og breadcrumbs:** `.blog-meta` har formen `✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: <dato> | Updated: <dato> | ⏱️ N min read` (Updated bare hvis den er forskjellig fra Published), og datoene skal være de samme som i schema. Breadcrumbs er `<nav class="breadcrumbs" aria-label="Breadcrumb">`.
 
 **Merke:** farger `#667eea` → `#764ba2` (gradient). Logoen i headeren er `🥛 NonCow`.
 
@@ -61,7 +63,7 @@ Ta utgangspunkt i `blog/best-plant-milk-for-baking.html` (front matter → head 
 5. Legg til et kort i `blog/index.html` (med dato og lesetid, ca. 220 ord/min)
 6. Legg til i `sitemap.xml` (`lastmod` = sist endret) og i `llms.txt` (riktig seksjon, én linje med beskrivelse)
 7. Lenk til artikkelen fra minst 2–3 relaterte artikler, så den ikke blir foreldreløs
-8. Når en artikkel endres: oppdater `dateModified` i schema, «Updated» i `.blog-meta` og `lastmod` i sitemap
+8. Når innholdet i en artikkel endres: oppdater `dateModified` i schema, «Updated» i `.blog-meta` og `lastmod` i sitemap til samme dato. Rene mal- eller markupendringer (byline, lenkekort, lazy loading) teller ikke, og da endres ingen av de tre. `lastmod` for artikler = `dateModified`
 
 ## Kjente mangler (ikke fikset ennå)
 

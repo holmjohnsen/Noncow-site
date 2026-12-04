@@ -32,7 +32,9 @@
         "image": "https://noncow.com/images/iced-coffee-milk-swirls.jpg",
         "author": {
           "@type": "Person",
+          "@id": "https://noncow.com/about#person",
           "name": "Øyvind Holm-Johnsen",
+          "url": "https://noncow.com/about",
           "sameAs": ["https://www.linkedin.com/in/holmjohnsen/"]
         },
         "publisher": {
@@ -147,15 +149,15 @@
         {% include header.html %}
         
         <!-- Breadcrumbs -->
-        <div class="breadcrumbs">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
             <a href="/">Home</a> > <a href="/blog/">Blog</a> > <span>Best Plant Milk for Iced Coffee</span>
-        </div>
+        </nav>
         
         <article>
             <h1>🧊 Best Plant Milk for Iced Coffee</h1>
             
             <div class="blog-meta">
-                📅 Published: December 14, 2025 | Updated: January 1, 2026 | ⏱️ 8 min read
+                ✍️ By <a href="/about" rel="author">Øyvind Holm-Johnsen</a> | 📅 Published: December 14, 2025 | Updated: January 1, 2026 | ⏱️ 8 min read
             </div>
             
             <img width="1080" height="721" src="/images/iced-coffee-milk-swirls.jpg" 
@@ -180,7 +182,7 @@
             
             <img width="1080" height="720" src="/images/iced-coffee-layered-glass.jpg" 
                  alt="Layered iced latte showing beautiful gradient of coffee and plant milk" 
-                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;">
+                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;" loading="lazy">
             
             <p><strong>Best for:</strong> Iced lattes, cold brew, aesthetic layered drinks, everyday iced coffee</p>
 
@@ -248,7 +250,7 @@
             
             <img width="1080" height="1514" src="/images/iced-coffee-cafe-straw.jpg" 
                  alt="Iced coffee with plant milk in a café cup with eco-friendly straw" 
-                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;">
+                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;" loading="lazy">
             
             <p><strong>Best for:</strong> Low-calorie iced coffee, light refreshing drinks, calorie-conscious coffee lovers</p>
 
@@ -357,7 +359,7 @@
             
             <img width="1080" height="660" src="/images/iced-coffee-frothy-latte.jpg" 
                  alt="Frothy iced latte with beautiful foam on a wooden serving board" 
-                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;">
+                 style="width: 100%; height: auto; border-radius: 12px; margin: 20px 0;" loading="lazy">
 
             <h3>Prevent Separation</h3>
             <p>The biggest challenge with plant milk in iced coffee is separation. Here's how to prevent it:</p>
@@ -456,6 +458,11 @@
                 <a href="/blog/best-plant-milk-for-smoothies.html" class="related-article-card">
                     <h3>🥤 Best Plant Milk for Smoothies</h3>
                     <p>Find the perfect base for your protein shakes and fruit smoothies</p>
+                </a>
+
+                <a href="/blog/best-plant-milk-for-matcha.html" class="related-article-card">
+                    <h3>🍵 Best Plant Milk for Matcha</h3>
+                    <p>Smooth plant milks for iced matcha too</p>
                 </a>
             </div>
         </div>
