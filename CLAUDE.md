@@ -65,6 +65,10 @@ Ta utgangspunkt i `blog/best-plant-milk-for-baking.html` (front matter → head 
 7. Lenk til artikkelen fra minst 2–3 relaterte artikler, så den ikke blir foreldreløs
 8. Når innholdet i en artikkel endres: oppdater `dateModified` i schema, «Updated» i `.blog-meta` og `lastmod` i sitemap til samme dato. Rene mal- eller markupendringer (byline, lenkekort, lazy loading) teller ikke, og da endres ingen av de tre. `lastmod` for artikler = `dateModified`
 
+## Artikkelkø og auto-publisering
+
+Nye artikler legges i `_queue/` (ikke publisert) og publiseres automatisk annenhver tirsdag av `.github/workflows/publish-queue.yml` via `_tools/publish_next.py`. Bare artikler med `"approved": true` i JSON-filen publiseres. Se `_queue/README.md`. Etter en automatisk publisering: `git pull` før du jobber lokalt.
+
 ## Kjente mangler (ikke fikset ennå)
 
 - Titlene inneholder «(2026)» og må oppdateres ved årsskiftet

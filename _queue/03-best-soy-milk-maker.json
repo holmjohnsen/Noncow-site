@@ -1,0 +1,35 @@
+{
+  "approved": false,
+  "num": 3,
+  "slug": "best-soy-milk-maker",
+  "emoji": "🫘",
+  "card_title": "Best Soy Milk Maker: Joyoung vs Tribest vs SoyaJoy",
+  "card_title_short": "Best Soy Milk Maker",
+  "excerpt": "Fresh soy milk for pennies a glass. Why a soy milk maker has to cook, how the main brands compare, and what to do with the leftover okara.",
+  "image": "plant-milk-soy-beans.jpg",
+  "image_w": 1200,
+  "image_h": 800,
+  "image_alt": "Dry soybeans in a bowl next to a glass of fresh soy milk",
+  "llms_section": "Equipment",
+  "llms_title": "Best soy milk maker",
+  "llms_desc": "How soy milk makers grind and cook, and how Joyoung, Tribest Soyabella and SoyaJoy compare on capacity, cleaning and taste",
+  "link_from": [
+    {
+      "slug": "soy-milk-benefits-healthy",
+      "blurb": "Make fresh soy milk at home for pennies a glass"
+    },
+    {
+      "slug": "soy-milk-vs-oat-milk",
+      "blurb": "Homemade soy milk: the machines compared"
+    },
+    {
+      "slug": "best-plant-milk-for-protein",
+      "blurb": "The cheapest way to high-protein plant milk"
+    },
+    {
+      "slug": "best-nut-milk-maker",
+      "blurb": "For soy milk, pick a machine that cooks"
+    }
+  ],
+  "read_min": 6
+}

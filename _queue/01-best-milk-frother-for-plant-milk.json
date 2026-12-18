@@ -1,0 +1,31 @@
+{
+  "approved": false,
+  "num": 1,
+  "slug": "best-milk-frother-for-plant-milk",
+  "emoji": "🫧",
+  "card_title": "Best Milk Frother for Plant Milk: Oat, Soy & Almond",
+  "card_title_short": "Best Milk Frother for Plant Milk",
+  "excerpt": "Handheld wand, jug frother or steam wand? Which frothers handle oat, soy and almond milk, what to spend, and why temperature matters more than the gadget.",
+  "image": "milk-frothing-pitcher-steam-wand.jpg",
+  "image_w": 1200,
+  "image_h": 800,
+  "image_alt": "Steel milk pitcher under an espresso machine steam wand, frothing milk",
+  "llms_section": "Equipment",
+  "llms_title": "Best milk frother for plant milk",
+  "llms_desc": "Frother types compared for oat, soy and almond milk, picks by budget, and frothing temperature tips",
+  "link_from": [
+    {
+      "slug": "best-plant-milk-for-lattes",
+      "blurb": "The frother that turns barista oat milk into latte foam"
+    },
+    {
+      "slug": "best-plant-milk-for-cappuccino",
+      "blurb": "Which frothers build stiff, dry cappuccino foam"
+    },
+    {
+      "slug": "best-plant-milk-for-coffee",
+      "blurb": "Froth plant milk at home without an espresso machine"
+    }
+  ],
+  "read_min": 7
+}

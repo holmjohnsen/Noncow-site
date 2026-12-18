@@ -1,0 +1,69 @@
+name: Publish next queued article
+
+# Runs every Tuesday, but only publishes every other Tuesday,
+# counted from the first publish day (ANCHOR). Run it by hand from
+# the Actions tab ("Run workflow") to publish the next article now.
+on:
+  schedule:
+    - cron: "17 7 * * 2"   # Tuesdays 07:17 UTC (08:17 Oslo in winter)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+env:
+  ANCHOR: "2027-01-05"
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Every other week?
+        id: gate
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          days=$(( ( $(date -u +%s) - $(date -u -d "$ANCHOR" +%s) ) / 86400 ))
+          if [ "$days" -ge 0 ] && [ $(( days % 14 )) -lt 7 ]; then
+            echo "go=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Off week (day $days since $ANCHOR), skipping."
+            echo "go=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/checkout@v4
+        if: steps.gate.outputs.go == 'true'
+
+      - name: Publish next approved article
+        if: steps.gate.outputs.go == 'true'
+        id: pub
+        run: |
+          out=$(python3 _tools/publish_next.py)
+          echo "$out"
+          urls=$(echo "$out" | sed -n 's/^URLS: *//p')
+          echo "urls=$urls" >> "$GITHUB_OUTPUT"
+
+      - name: Commit and push
+        if: steps.gate.outputs.go == 'true' && steps.pub.outputs.urls != ''
+        run: |
+          git config user.name "noncow-publisher"
+          git config user.email "noncow-publisher@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish queued article: $(echo '${{ steps.pub.outputs.urls }}' | cut -d' ' -f1 | sed 's#.*/##')"
+          git push
+
+      - name: Make sure GitHub Pages rebuilds
+        if: steps.gate.outputs.go == 'true' && steps.pub.outputs.urls != ''
+        continue-on-error: true
+        run: |
+          curl -s -X POST -H "Authorization: Bearer ${{ secrets.GITHUB_TOKEN }}" \
+            -H "Accept: application/vnd.github+json" \
+            "https://api.github.com/repos/${{ github.repository }}/pages/builds"
+
+      - name: Notify IndexNow (Bing) after the build
+        if: steps.gate.outputs.go == 'true' && steps.pub.outputs.urls != ''
+        run: |
+          sleep 150
+          sh _tools/indexnow.sh ${{ steps.pub.outputs.urls }}

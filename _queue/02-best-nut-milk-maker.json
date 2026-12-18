@@ -1,0 +1,31 @@
+{
+  "approved": false,
+  "num": 2,
+  "slug": "best-nut-milk-maker",
+  "emoji": "🌰",
+  "card_title": "Best Nut Milk Maker: Almond Cow vs Nutr vs ChefWave",
+  "card_title_short": "Best Nut Milk Maker",
+  "excerpt": "Do you need a $250 machine to make almond or oat milk at home? Batch size, heating, cleaning and real cost per quart compared, plus the $15 alternative.",
+  "image": "plant-milk-almond-orchard.jpg",
+  "image_w": 1200,
+  "image_h": 800,
+  "image_alt": "Glass of homemade almond milk next to almonds in an orchard setting",
+  "llms_section": "Equipment",
+  "llms_title": "Best nut milk maker",
+  "llms_desc": "Almond Cow, Nutr, ChefWave and blender plus nut milk bag compared on batch size, heat, cleaning and cost",
+  "link_from": [
+    {
+      "slug": "oat-milk-vs-almond-milk",
+      "blurb": "Make oat or almond milk at home with a milk maker"
+    },
+    {
+      "slug": "plant-milk-flavor-comparison",
+      "blurb": "Homemade milk tastes different: the machines compared"
+    },
+    {
+      "slug": "best-plant-milk-for-environment",
+      "blurb": "Skip the cartons: making plant milk at home"
+    }
+  ],
+  "read_min": 6
+}
